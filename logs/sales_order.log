@@ -1,0 +1,15 @@
+2026-05-29 13:37:41,466 | INFO | Total Orders Found: 6
+2026-05-29 13:37:41,466 | INFO | Processing SO-2024-001
+2026-05-29 13:37:41,466 | INFO | Invoice Generated: C:\Users\user\Documents\My Projects\sales-order-processing\invoices/SO-2024-001.pdf
+2026-05-29 13:37:41,466 | INFO | Processing SO-2024-002
+2026-05-29 13:37:41,482 | INFO | Invoice Generated: C:\Users\user\Documents\My Projects\sales-order-processing\invoices/SO-2024-002.pdf
+2026-05-29 13:37:41,482 | INFO | Processing SO-2024-003
+2026-05-29 13:37:41,482 | ERROR | TOTAL MISMATCH | Order=SO-2024-003 | Calculated=9500.00 | Given=9000.0
+2026-05-29 13:37:41,482 | WARNING | Skipping SO-2024-003
+2026-05-29 13:37:41,482 | INFO | Processing SO-2024-004
+2026-05-29 13:37:41,482 | INFO | Invoice Generated: C:\Users\user\Documents\My Projects\sales-order-processing\invoices/SO-2024-004.pdf
+2026-05-29 13:37:41,482 | INFO | Processing SO-2024-005
+2026-05-29 13:37:41,482 | INFO | Invoice Generated: C:\Users\user\Documents\My Projects\sales-order-processing\invoices/SO-2024-005.pdf
+2026-05-29 13:37:41,482 | INFO | Processing SO-2024-006
+2026-05-29 13:37:41,482 | ERROR | TOTAL MISMATCH | Order=SO-2024-006 | Calculated=3400.00 | Given=2000.0
+2026-05-29 13:37:41,482 | WARNING | Skipping SO-2024-006
